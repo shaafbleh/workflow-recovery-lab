@@ -1,10 +1,10 @@
 # Workflow recovery lab
 
-[![test](https://github.com/shaafbleh/workflow-recovery-lab/actions/workflows/test.yml/badge.svg)](https://github.com/shaafbleh/workflow-recovery-lab/actions/workflows/test.yml)
+[![test](https://github.com/Vorthryss/workflow-recovery-lab/actions/workflows/test.yml/badge.svg)](https://github.com/Vorthryss/workflow-recovery-lab/actions/workflows/test.yml)
 
 A background worker meets three problems sooner or later: the same event arrives twice, the service it calls times
 out, and the worker stops halfway through a write. This is a small engine that handles all three, and a page where you
-can cause each one and watch the recovery. Try it at [shaafbleh.github.io/workflow-recovery-lab](https://shaafbleh.github.io/workflow-recovery-lab/).
+can cause each one and watch the recovery. Try it at [vorthryss.github.io/workflow-recovery-lab](https://vorthryss.github.io/workflow-recovery-lab/).
 
 ## What it handles
 
