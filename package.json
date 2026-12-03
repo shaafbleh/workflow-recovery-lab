@@ -1,0 +1,13 @@
+{
+  "name": "workflow-recovery-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small engine for duplicate events, connector timeouts and interrupted writes, with a page to break it and watch it recover",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
