@@ -4,7 +4,7 @@
 
 A background worker meets three problems sooner or later: the same event arrives twice, the service it calls times
 out, and the worker stops halfway through a write. This is a small engine that handles all three, and a page where you
-can cause each one and watch the recovery. Try it at [vorthryss.com/lab](https://vorthryss.com/lab/).
+can cause each one and watch the recovery. Try it at [shaafbleh.github.io/workflow-recovery-lab](https://shaafbleh.github.io/workflow-recovery-lab/).
 
 ## What it handles
 
